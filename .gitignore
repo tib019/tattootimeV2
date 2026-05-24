@@ -64,6 +64,14 @@ node_modules/
 
 # dotenv environment variables file
 .env
+.env.local
+.env.production
+.env.*
+!.env.example
+
+# Firebase extension environment files
+extensions/*.env
+extensions/firestore-send-email.env
 
 # dataconnect generated files
 .dataconnect
